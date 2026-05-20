@@ -1,0 +1,32 @@
+{
+  "$schema": "https://www.schemastore.org/package.json",
+  "private": true,
+  "type": "module",
+  "main": "expo-router/entry",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "start": "expo start"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "~19.2.10",
+    "concurrently": "^9.0.1",
+    "laravel-vite-plugin": "^3.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.9.2",
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~55.0.11",
+    "@react-native-async-storage/async-storage": "^3.0.3",
+    "axios": "^1.16.1",
+    "expo": "^55.0.25",
+    "expo-router": "~55.0.15",
+    "expo-splash-screen": "~55.0.21",
+    "expo-status-bar": "~55.0.6",
+    "react-dom": "19.2.0",
+    "react-native-chart-kit": "^6.12.2",
+    "react-native-web": "^0.21.0"
+  }
+}
